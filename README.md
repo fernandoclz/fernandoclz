@@ -15,10 +15,3 @@ Soy un desarrollador apasionado por crear soluciones útiles, aprender nuevas te
 📫 Puedes contactarme a través de GitHub o LinkedIn.
 
 ⚡ Fun fact: Siempre estoy buscando formas de organizar mejor mi flujo de trabajo.
-
-📊 Stats
-<p>
-  <img src="https://stats-brown-rho.vercel.app/api?username=fernandoclz&theme=cobalt&include_all_commits=true&count_private=true&hide_title=true" alt="Commit Stats"/>
-  <img src="https://stats-brown-rho.vercel.app/api/top-langs/?username=fernandoclz&theme=cobalt&hide=jupyter%20notebook&layout=compact" alt="Language Stats" />
-</p>
-
