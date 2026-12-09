@@ -1,17 +1,24 @@
-Hi there! I'm Fernando 👋
+## Hola, soy Fernando 👋
 
-Soy un desarrollador apasionado por crear soluciones útiles, aprender nuevas tecnologías y mejorar cada día. Me gusta trabajar con proyectos que combinan creatividad y lógica.
+**Ingeniero Cloud & DevOps junior** · Madrid · ES · EN · 中文
 
-🚀 About Me
+Ingeniero de Computadores (UCM, 2026). Empecé en la parte más baja del stack —C, Linux, sistemas embebidos y tiempo real— y ahora trabajo en infraestructura.
 
-🔭 Actualmente trabajando en proyectos personales y aprendiendo continuamente.
+- ☁️ En **MAPFRE** diseñé un modelo FinOps sobre **OpenShift** con Prometheus y kube-state-metrics, y automaticé informes sobre **AWS** con **Ansible** y **GitOps**.
+- 🤖 Ahora soy **Field Application Engineer** en Multiway Robotics: puesta en marcha de robots AGV/AMR y troubleshooting sobre Linux y redes.
+- 🌱 Aprendiendo **Terraform**: preparo la certificación HashiCorp Terraform Associate, y después AWS Solutions Architect.
+- 🔭 Busco un primer rol de **Cloud / DevOps / Platform Engineering** en Madrid (híbrido o remoto).
 
-🌱 Ampliando mis conocimientos en desarrollo web, backend y frameworks modernos.
+### 🛠️ Tecnologías
 
-👯 Abierto a colaborar en proyectos interesantes o de código abierto.
+`AWS` `Kubernetes` `OpenShift` `Docker` `Ansible` `GitOps` `Prometheus` `Linux` `Bash` `Python` `C/C++` `Git`
 
-💬 Pregúntame sobre C/C++, Python, Git, o cualquier cosa relacionada con desarrollo.
+### 📌 Proyectos destacados
 
-📫 Puedes contactarme a través de GitHub o LinkedIn.
+- **[MorseBerry](https://github.com/fernandoclz/MorseBerry)**: entrenador y decodificador Morse sobre Raspberry Pi Zero 2W (TFG, 10/10).
+- **[Blackjack Distribuido](https://github.com/fernandoclz/PSD)**: el mismo juego con sockets TCP, servicios SOAP y MPI.
+- **[MyLittlePlanet](https://github.com/fernandoclz/MyLittlePlanet)**: simulador gravitatorio en Java.
 
-⚡ Fun fact: Siempre estoy buscando formas de organizar mejor mi flujo de trabajo.
+### 📫 Contacto
+
+[Web](https://fernandoclz.github.io) · [LinkedIn](https://linkedin.com/in/fernando-liu-zhang) · fernandoliuzhang@gmail.com
